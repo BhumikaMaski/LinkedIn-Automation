@@ -1,0 +1,108 @@
+2025-12-21T12:47:41.041+0530	INFO	app/main.go:41	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T12:49:06.661+0530	INFO	app/main.go:41	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T12:50:01.072+0530	INFO	app/main.go:41	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T12:50:06.427+0530	INFO	app/main.go:64	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T12:50:06.429+0530	INFO	scheduler/scheduler.go:53	Task added to scheduler	{"task_name": "send_connection_requests"}
+2025-12-21T12:50:06.430+0530	INFO	scheduler/scheduler.go:53	Task added to scheduler	{"task_name": "send_followup_messages"}
+2025-12-21T12:50:06.430+0530	INFO	scheduler/scheduler.go:58	Starting scheduler
+2025-12-21T12:57:36.380+0530	INFO	app/main.go:41	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T12:57:44.000+0530	INFO	app/main.go:64	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T12:57:46.368+0530	INFO	app/main.go:87	Successfully navigated to example.com	{"url": "https://example.com", "action": "navigation_success", "package": "main"}
+2025-12-21T12:57:56.370+0530	INFO	scheduler/scheduler.go:53	Task added to scheduler	{"task_name": "send_connection_requests"}
+2025-12-21T12:57:56.371+0530	INFO	scheduler/scheduler.go:53	Task added to scheduler	{"task_name": "send_followup_messages"}
+2025-12-21T12:57:56.371+0530	INFO	scheduler/scheduler.go:58	Starting scheduler
+2025-12-21T12:57:57.998+0530	INFO	app/main.go:75	Shutdown signal received	{"action": "shutdown_initiated", "package": "main"}
+2025-12-21T12:57:58.045+0530	INFO	app/main.go:86	Browser closed successfully	{"action": "browser_close", "package": "main"}
+2025-12-21T13:00:33.358+0530	INFO	app/main.go:103	Shutdown signal received	{"action": "shutdown_initiated", "package": "main"}
+2025-12-21T13:00:33.390+0530	INFO	app/main.go:114	Browser closed successfully	{"action": "browser_close", "package": "main"}
+2025-12-21T13:00:38.624+0530	INFO	app/main.go:41	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:00:42.396+0530	INFO	app/main.go:64	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T13:00:44.646+0530	INFO	app/main.go:87	Successfully navigated to example.com	{"url": "https://example.com", "action": "navigation_success", "package": "main"}
+2025-12-21T13:00:54.648+0530	INFO	scheduler/scheduler.go:53	Task added to scheduler	{"task_name": "send_connection_requests"}
+2025-12-21T13:00:54.651+0530	INFO	scheduler/scheduler.go:53	Task added to scheduler	{"task_name": "send_followup_messages"}
+2025-12-21T13:00:54.651+0530	INFO	scheduler/scheduler.go:58	Starting scheduler
+2025-12-21T13:01:41.624+0530	INFO	app/main.go:103	Shutdown signal received	{"action": "shutdown_initiated", "package": "main"}
+2025-12-21T13:01:41.630+0530	INFO	app/main.go:114	Browser closed successfully	{"action": "browser_close", "package": "main"}
+2025-12-21T13:02:50.614+0530	INFO	app/main.go:45	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:02:53.673+0530	INFO	app/main.go:74	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T13:02:56.231+0530	INFO	app/main.go:97	Successfully navigated to example.com	{"url": "https://example.com", "action": "navigation_success", "package": "main"}
+2025-12-21T13:03:06.235+0530	INFO	scheduler/scheduler.go:53	Task added to scheduler	{"task_name": "send_connection_requests"}
+2025-12-21T13:03:06.236+0530	INFO	scheduler/scheduler.go:53	Task added to scheduler	{"task_name": "send_followup_messages"}
+2025-12-21T13:03:06.236+0530	INFO	scheduler/scheduler.go:58	Starting scheduler
+2025-12-21T13:06:03.621+0530	INFO	app/main.go:113	Shutdown signal received	{"action": "shutdown_initiated", "package": "main"}
+2025-12-21T13:06:03.661+0530	INFO	app/main.go:124	Browser closed successfully	{"action": "browser_close", "package": "main"}
+2025-12-21T13:06:48.379+0530	INFO	app/main.go:45	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:07:45.211+0530	INFO	app/main.go:45	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:07:48.376+0530	INFO	app/main.go:74	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T13:07:51.549+0530	INFO	app/main.go:97	Successfully navigated to example.com	{"url": "https://example.com", "action": "navigation_success", "package": "main"}
+2025-12-21T13:08:01.554+0530	INFO	scheduler/scheduler.go:53	Task added to scheduler	{"task_name": "send_connection_requests"}
+2025-12-21T13:08:01.554+0530	INFO	scheduler/scheduler.go:53	Task added to scheduler	{"task_name": "send_followup_messages"}
+2025-12-21T13:08:01.555+0530	INFO	scheduler/scheduler.go:58	Starting scheduler
+2025-12-21T13:14:36.117+0530	INFO	app/main.go:113	Shutdown signal received	{"action": "shutdown_initiated", "package": "main"}
+2025-12-21T13:14:36.174+0530	INFO	app/main.go:124	Browser closed successfully	{"action": "browser_close", "package": "main"}
+2025-12-21T13:15:10.296+0530	INFO	app/main.go:45	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:15:13.929+0530	INFO	app/main.go:74	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T13:15:43.033+0530	INFO	scheduler/scheduler.go:53	Task added to scheduler	{"task_name": "send_connection_requests"}
+2025-12-21T13:15:43.035+0530	INFO	scheduler/scheduler.go:53	Task added to scheduler	{"task_name": "send_followup_messages"}
+2025-12-21T13:15:43.035+0530	INFO	scheduler/scheduler.go:58	Starting scheduler
+2025-12-21T13:20:35.231+0530	INFO	app/main.go:167	Shutdown signal received	{"action": "shutdown_initiated", "package": "main"}
+2025-12-21T13:20:35.351+0530	INFO	app/main.go:178	Browser closed successfully	{"action": "browser_close", "package": "main"}
+2025-12-21T13:21:22.576+0530	INFO	app/main.go:45	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:21:26.732+0530	INFO	app/main.go:74	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T13:23:06.676+0530	INFO	app/main.go:45	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:23:11.066+0530	INFO	app/main.go:74	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T13:25:59.483+0530	INFO	app/main.go:45	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:26:04.631+0530	INFO	app/main.go:74	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T13:32:24.353+0530	INFO	app/main.go:45	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:32:30.744+0530	INFO	app/main.go:74	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T13:33:04.378+0530	INFO	scheduler/scheduler.go:53	Task added to scheduler	{"task_name": "send_connection_requests"}
+2025-12-21T13:33:04.387+0530	INFO	scheduler/scheduler.go:53	Task added to scheduler	{"task_name": "send_followup_messages"}
+2025-12-21T13:33:04.387+0530	INFO	scheduler/scheduler.go:53	Task added to scheduler	{"task_name": "check_new_messages"}
+2025-12-21T13:33:04.387+0530	INFO	scheduler/scheduler.go:58	Starting scheduler
+2025-12-21T13:33:17.443+0530	INFO	app/main.go:180	Shutdown signal received	{"action": "shutdown_initiated", "package": "main"}
+2025-12-21T13:33:17.462+0530	INFO	app/main.go:191	Browser closed successfully	{"action": "browser_close", "package": "main"}
+2025-12-21T13:35:14.178+0530	INFO	app/main.go:45	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:35:21.209+0530	INFO	app/main.go:74	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T13:35:52.515+0530	INFO	scheduler/scheduler.go:53	Task added to scheduler	{"task_name": "send_connection_requests"}
+2025-12-21T13:35:52.540+0530	INFO	scheduler/scheduler.go:53	Task added to scheduler	{"task_name": "send_followup_messages"}
+2025-12-21T13:35:52.541+0530	INFO	scheduler/scheduler.go:58	Starting scheduler
+2025-12-21T13:36:04.743+0530	INFO	app/main.go:167	Shutdown signal received	{"action": "shutdown_initiated", "package": "main"}
+2025-12-21T13:36:04.808+0530	INFO	app/main.go:178	Browser closed successfully	{"action": "browser_close", "package": "main"}
+2025-12-21T13:38:47.273+0530	INFO	app/main.go:45	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:38:57.037+0530	INFO	app/main.go:74	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T13:43:07.338+0530	INFO	app/main.go:184	Shutdown signal received	{"action": "shutdown_initiated", "package": "main"}
+2025-12-21T13:43:07.405+0530	INFO	app/main.go:195	Browser closed successfully	{"action": "browser_close", "package": "main"}
+2025-12-21T13:43:14.618+0530	INFO	app/main.go:45	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:43:18.737+0530	INFO	app/main.go:74	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T13:45:32.054+0530	INFO	app/main.go:184	Shutdown signal received	{"action": "shutdown_initiated", "package": "main"}
+2025-12-21T13:45:32.127+0530	INFO	app/main.go:195	Browser closed successfully	{"action": "browser_close", "package": "main"}
+2025-12-21T13:47:09.107+0530	INFO	app/main.go:45	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:47:13.561+0530	INFO	app/main.go:74	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T13:48:23.347+0530	INFO	app/main.go:45	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:48:27.374+0530	INFO	app/main.go:74	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T13:50:27.911+0530	INFO	app/main.go:86	Shutdown signal received	{"action": "shutdown_initiated", "package": "main"}
+2025-12-21T13:50:27.934+0530	INFO	app/main.go:97	Browser closed successfully	{"action": "browser_close", "package": "main"}
+2025-12-21T13:51:56.451+0530	INFO	app/main.go:45	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:52:01.253+0530	INFO	app/main.go:74	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T13:54:10.455+0530	INFO	app/main.go:86	Shutdown signal received	{"action": "shutdown_initiated", "package": "main"}
+2025-12-21T13:54:10.480+0530	INFO	app/main.go:97	Browser closed successfully	{"action": "browser_close", "package": "main"}
+2025-12-21T13:54:16.732+0530	INFO	app/main.go:45	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:54:23.414+0530	INFO	app/main.go:74	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T13:55:54.316+0530	INFO	app/main.go:86	Shutdown signal received	{"action": "shutdown_initiated", "package": "main"}
+2025-12-21T13:55:54.411+0530	INFO	app/main.go:97	Browser closed successfully	{"action": "browser_close", "package": "main"}
+2025-12-21T13:56:30.305+0530	INFO	app/main.go:41	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:56:39.512+0530	INFO	app/main.go:70	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T13:57:11.142+0530	INFO	app/main.go:41	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T13:57:27.449+0530	INFO	app/main.go:70	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T14:03:05.003+0530	INFO	app/main.go:41	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T14:03:09.940+0530	INFO	app/main.go:70	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T14:06:21.186+0530	INFO	app/main.go:41	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T14:06:23.478+0530	INFO	app/main.go:70	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T14:10:31.280+0530	INFO	app/main.go:41	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T14:10:33.299+0530	INFO	app/main.go:70	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T14:12:49.037+0530	INFO	app/main.go:41	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T14:12:50.825+0530	INFO	app/main.go:70	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T14:17:15.383+0530	INFO	app/main.go:41	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T14:17:17.364+0530	INFO	app/main.go:70	Browser initialized	{"action": "browser_init", "package": "main"}
+2025-12-21T14:19:43.020+0530	INFO	app/main.go:41	Application started	{"headless_mode": false, "session_file": "./sessions/linkedin_session.json"}
+2025-12-21T14:19:44.655+0530	INFO	app/main.go:70	Browser initialized	{"action": "browser_init", "package": "main"}
